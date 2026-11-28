@@ -202,6 +202,6 @@ ${renderFaq(copy.faqTitle, faq)}
 <section class="tw-how" id="course-gift"><h2>${esc(giftTitle)}</h2><p>${esc(giftReady ? giftOpen : giftClosed)}</p>
 ${giftReady ? `<a class="button" data-course-gift href="${esc(checkout)}">${esc(giftLabel)}</a>` : `<a class="link" href="#course-portal">${portalTitle} ↑</a>`}</section>
 ${checkout ? `<div class="course-actions">${buyAction} ${giftLink}</div>` : ''}
-</main><footer class="tw-footer"><a href="${home}">${esc(copy.home)}</a><a href="${copy.libraryPath}">${esc(copy.library)}</a>${renderReviewsLink(lang)}</footer><script type="module" src="/course-payment-help.js"></script></body></html>`);
+</main><footer class="tw-footer"><a href="${home}">${esc(copy.home)}</a><a href="${copy.libraryPath}">${esc(copy.library)}</a>${renderReviewsLink(lang)}</footer><script type="module" src="/course-payment-help.js"></script>${lang === 'ru' ? '<script type="module" src="/creator-referral.js"></script>' : ''}</body></html>`);
   }
 }

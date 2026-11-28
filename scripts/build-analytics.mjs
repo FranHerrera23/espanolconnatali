@@ -19,6 +19,7 @@ if (production) {
       }
     }
   }
+  await build({ entryPoints: ['site/creator-referral.js'], bundle: true, format: 'esm', minify: true, outfile: 'dist/creator-referral.js' });
   await walk('dist');
   console.log('Analytics: ' + count + ' public learning/home pages; private and preview routes excluded.');
 }
