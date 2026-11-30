@@ -166,5 +166,9 @@
   "ask-for-a-haircut": [
     "Cómo pedir un corte de pelo en España",
     "Pedí turno, acordá la longitud y confirmá qué incluye el servicio."
+  ],
+  "get-a-library-card": [
+    "Cómo hacerte el carné de la biblioteca",
+    "Pide el carné, toma un libro en préstamo y confirma cuándo devolverlo."
   ]
 }

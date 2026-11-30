@@ -1923,5 +1923,51 @@
       "source": "Autorización general de publicación autónoma diaria."
     },
     "pillar": "P5"
+  },
+  {
+    "id": "ECN-FR-048",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/get-a-library-card.md",
+    "route": "/resources/get-a-library-card/",
+    "title": "Как записаться в библиотеку и взять книгу домой",
+    "titleEs": "Cómo hacerse el carné de la biblioteca y llevarse un libro en préstamo",
+    "description": "Как оформить читательский билет, взять, забронировать и вернуть книгу в Испании. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-11-30",
+    "publishedAt": "2026-11-30",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://sede.madrid.es/portal/site/tramites/menuitem.62876cb64654a55e2dbd7003a8a409a0/?vgnextchannel=367637c190180210VgnVCM100000c90da8c0RCRD&vgnextoid=0692da34feaed010VgnVCM2000000c205a0RCRD",
+      "https://www.madrid.es/portales/munimadrid/es/Informacion-y-servicios/?idCapitulo=11450150&vgnextchannel=a3a1d47ffee28010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=632b1a7bef1a6310VgnVCM2000000c205a0aRCRD",
+      "https://bibliotecavirtual.diba.cat/es/ajuda/carnet",
+      "https://www.madrid.es/portales/munimadrid/es/Inicio/Educacion-y-empleo/Educacion/Direcciones-y-telefonos/Preguntas-frecuentes-sobre-las-Bibliotecas-Publicas/?vgnextchannel=c031c5dee78fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=2d5e626ac5cae310VgnVCM2000000c205a0aRCRD",
+      "https://www.rae.es/dpd/carn%C3%A9",
+      "https://commons.wikimedia.org/wiki/File:Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez,_a_Barcelona_%284%29.jpg",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/choose-a-book-in-spanish/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "choose-a-book-in-spanish.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1821,
+    "sha256": "16ee6fcb49ef635b53aad6e76c89b48248b971a61347e1ece8296e01d8e07004",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

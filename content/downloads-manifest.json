@@ -620,6 +620,18 @@
       "pages": 5,
       "bytes": 141368,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-048",
+      "articleRoute": "/resources/get-a-library-card/",
+      "sourceFile": "editorial/articles/get-a-library-card.md",
+      "sourceSha256": "16ee6fcb49ef635b53aad6e76c89b48248b971a61347e1ece8296e01d8e07004",
+      "file": "output/pdf/2026-11-30/get-a-library-card-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/get-a-library-card-workbook-ru.pdf",
+      "sha256": "8635fe076a45464cdeb94379e1001b7c52abfbd45b13b1c3954794c3fc814104",
+      "pages": 7,
+      "bytes": 1384850,
+      "status": "approved_for_web_release"
     }
   ]
 }
