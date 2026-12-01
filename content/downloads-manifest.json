@@ -632,6 +632,18 @@
       "pages": 7,
       "bytes": 1384850,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-049",
+      "articleRoute": "/resources/read-empuries-greek-roman/",
+      "sourceFile": "editorial/articles/read-empuries-greek-roman.md",
+      "sourceSha256": "f89485256cad85affa99ff6146d0104c71b2cb2eaa1388b7ec411e0d59adb05c",
+      "file": "output/pdf/2026-12-01/read-empuries-greek-roman-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/read-empuries-greek-roman-workbook-ru.pdf",
+      "sha256": "f9cc7bb487b78e7e3290b273716954d0a29b1f0a1102b09f325d2af080d1fe76",
+      "pages": 10,
+      "bytes": 1684387,
+      "status": "approved_for_web_release"
     }
   ]
 }

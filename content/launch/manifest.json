@@ -1969,5 +1969,51 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-049",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/read-empuries-greek-roman.md",
+    "route": "/resources/read-empuries-greek-roman/",
+    "title": "Эмпуриес: как различить греческий и римский город и спросить о том, что вы видите",
+    "titleEs": "Cómo leer las ruinas griegas y romanas de Empúries",
+    "description": "Как читать подписи в Эмпуриесе, различать греческие и римские остатки и уточнять эпоху по-испански. Пять диалогов и двенадцать упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-01",
+    "publishedAt": "2026-12-01",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://patrimoni.gencat.cat/es/node/1352",
+      "https://dle.rae.es/poco",
+      "https://www.macempuries.cat/Sobre-el-MAC-Empuries/Itinerari-arqueologic/Ciutat-grega",
+      "https://commons.wikimedia.org/wiki/File:Mosaic_-_Emp%C3%BAries_%28Forum%29_2005-03-27.jpg",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/tell-what-you-liked-at-an-exhibition/",
+      "/resources/choose-a-museum-ticket/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "tell-what-you-liked-at-an-exhibition.md",
+      "choose-a-museum-ticket.md"
+    ],
+    "wordCount": 2053,
+    "sha256": "f89485256cad85affa99ff6146d0104c71b2cb2eaa1388b7ec411e0d59adb05c",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
