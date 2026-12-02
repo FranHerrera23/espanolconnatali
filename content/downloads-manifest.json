@@ -644,6 +644,18 @@
       "pages": 10,
       "bytes": 1684387,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-050",
+      "articleRoute": "/resources/pick-up-a-parcel-at-correos/",
+      "sourceFile": "editorial/articles/pick-up-a-parcel-at-correos.md",
+      "sourceSha256": "4b38871cf3674e50155209dfb72519b4bb65a4a7e79f76be8f6ceae8ed0c7598",
+      "file": "output/pdf/2026-12-02/pick-up-a-parcel-at-correos-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/pick-up-a-parcel-at-correos-workbook-ru.pdf",
+      "sha256": "60fb4516390553854cbb53d8c70d96172c0026352dd497d474134bae269844ba",
+      "pages": 7,
+      "bytes": 1225737,
+      "status": "approved_for_web_release"
     }
   ]
 }

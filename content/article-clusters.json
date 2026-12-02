@@ -72,7 +72,8 @@
         "print-a-document-in-spanish",
         "ask-for-a-haircut",
         "get-a-library-card",
-        "read-empuries-greek-roman"
+        "read-empuries-greek-roman",
+        "pick-up-a-parcel-at-correos"
       ]
     }
   ]

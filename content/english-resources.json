@@ -174,5 +174,9 @@
   "read-empuries-greek-roman": [
     "Reading the Greek and Roman ruins at Empúries",
     "Learn to read labels and ask what period the remains are from."
+  ],
+  "pick-up-a-parcel-at-correos": [
+    "Picking up a parcel at Correos",
+    "Check your notice, collection point and deadline."
   ]
 }

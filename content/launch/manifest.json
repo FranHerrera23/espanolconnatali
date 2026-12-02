@@ -2015,5 +2015,49 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-050",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/pick-up-a-parcel-at-correos.md",
+    "route": "/resources/pick-up-a-parcel-at-correos/",
+    "title": "Как забрать посылку в Correos и уточнить срок выдачи",
+    "titleEs": "Cómo recoger un paquete en Correos",
+    "description": "Как прочитать извещение Correos, проверить место и срок выдачи и получить посылку. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-02",
+    "publishedAt": "2026-12-02",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://www.correos.es/es/es/particulares/recibir",
+      "https://www.correos.es/es/es/atencion-al-cliente/recibir/recoger-envio",
+      "https://www.correos.es/es/es/actualidad/2026/oficina-o-citypaq--elige-el-metodo-de-recogida-que-mejor-se-adap",
+      "https://commons.wikimedia.org/wiki/File:Oficina_de_Correos_en_Maceda.jpg",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/confirm-delivery-address/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "confirm-delivery-address.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1645,
+    "sha256": "4b38871cf3674e50155209dfb72519b4bb65a4a7e79f76be8f6ceae8ed0c7598",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
