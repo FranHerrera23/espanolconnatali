@@ -2059,5 +2059,49 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-051",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/ask-for-a-clothing-alteration.md",
+    "route": "/resources/ask-for-a-clothing-alteration/",
+    "title": "Как объяснить в испанском ателье, что нужно подшить или починить",
+    "titleEs": "Cómo pedir un arreglo de ropa en España",
+    "description": "Как попросить укоротить брюки или починить молнию, согласовать цену и проверить работу. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-03",
+    "publishedAt": "2026-12-03",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://dle.rae.es/dobladillo",
+      "https://dle.rae.es/cremallera",
+      "https://costurasrosaalbina.es/",
+      "https://commons.wikimedia.org/wiki/File:Sewing_machine_close_up.JPG",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/try-on-clothes-in-spanish/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "try-on-clothes-in-spanish.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1485,
+    "sha256": "65940ab3d46830a7506f2de99ad9c9bb5e53d8d2c5593e565054e5b8964576df",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

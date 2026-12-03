@@ -656,6 +656,18 @@
       "pages": 7,
       "bytes": 1225737,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-051",
+      "articleRoute": "/resources/ask-for-a-clothing-alteration/",
+      "sourceFile": "editorial/articles/ask-for-a-clothing-alteration.md",
+      "sourceSha256": "65940ab3d46830a7506f2de99ad9c9bb5e53d8d2c5593e565054e5b8964576df",
+      "file": "output/pdf/2026-12-03/ask-for-a-clothing-alteration-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/ask-for-a-clothing-alteration-workbook-ru.pdf",
+      "sha256": "4a674d1285f4a5a486835675de0416d086702842722453c786282201c486d362",
+      "pages": 7,
+      "bytes": 782447,
+      "status": "approved_for_web_release"
     }
   ]
 }

@@ -178,5 +178,9 @@
   "pick-up-a-parcel-at-correos": [
     "Picking up a parcel at Correos",
     "Check your notice, collection point and deadline."
+  ],
+  "ask-for-a-clothing-alteration": [
+    "How to ask for a clothing alteration",
+    "Ask for a hem or zip repair and confirm the price and pickup date."
   ]
 }
