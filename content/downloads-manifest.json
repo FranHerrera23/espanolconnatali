@@ -668,6 +668,18 @@
       "pages": 7,
       "bytes": 782447,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-052",
+      "articleRoute": "/resources/buy-bread-at-a-bakery/",
+      "sourceFile": "editorial/articles/buy-bread-at-a-bakery.md",
+      "sourceSha256": "283ce262a3cec93ec61c74abab0b9d69dbf86106e44fc0f1473b9e2aad6f11e1",
+      "file": "output/pdf/2026-12-04/buy-bread-at-a-bakery-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/buy-bread-at-a-bakery-workbook-ru.pdf",
+      "sha256": "98c3c0954be3552bdf12319d225b1de894852b20c61ce5f9096e44e512d1d57e",
+      "pages": 7,
+      "bytes": 1222985,
+      "status": "approved_for_web_release"
     }
   ]
 }

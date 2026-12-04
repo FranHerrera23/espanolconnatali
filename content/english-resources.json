@@ -182,5 +182,9 @@
   "ask-for-a-clothing-alteration": [
     "How to ask for a clothing alteration",
     "Ask for a hem or zip repair and confirm the price and pickup date."
+  ],
+  "buy-bread-at-a-bakery": [
+    "How to buy bread at a bakery in Spain",
+    "Choose a loaf, ask about weight and price, and request slices."
   ]
 }

@@ -2103,5 +2103,50 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-052",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/buy-bread-at-a-bakery.md",
+    "route": "/resources/buy-bread-at-a-bakery/",
+    "title": "Как купить хлеб в испанской пекарне и попросить нарезать его",
+    "titleEs": "Cómo comprar pan en una panadería española",
+    "description": "Как выбрать хлеб, уточнить цену и вес, попросить нарезать буханку и сделать заказ на завтра. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-04",
+    "publishedAt": "2026-12-04",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://dle.rae.es/barra",
+      "https://dle.rae.es/hogaza",
+      "https://dle.rae.es/rebanada",
+      "https://www.boe.es/buscar/act.php?id=BOE-A-2019-6994#a4",
+      "https://commons.wikimedia.org/wiki/File:Hogaza_de_%C3%81vila.jpg",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/at-a-cafe/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "at-a-cafe.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1480,
+    "sha256": "283ce262a3cec93ec61c74abab0b9d69dbf86106e44fc0f1473b9e2aad6f11e1",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
