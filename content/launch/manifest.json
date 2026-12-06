@@ -2148,5 +2148,50 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-053",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/choose-a-houseplant-in-spanish.md",
+    "route": "/resources/choose-a-houseplant-in-spanish/",
+    "title": "Как выбрать комнатное растение и спросить об уходе на испанском",
+    "titleEs": "Cómo elegir una planta de interior y preguntar por sus cuidados",
+    "description": "Как описать освещение, спросить о поливе и выбрать горшок в испанском магазине растений. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-06",
+    "publishedAt": "2026-12-06",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://www.rhs.org.uk/plants/types/houseplants/choosing-the-best",
+      "https://dle.rae.es/regar",
+      "https://www.rhs.org.uk/plants/types/houseplants/growing-guide",
+      "https://dle.rae.es/maceta",
+      "https://commons.wikimedia.org/wiki/File:House_plants.jpg",
+      "https://creativecommons.org/licenses/by/2.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/choose-a-book-in-spanish/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "choose-a-book-in-spanish.md"
+    ],
+    "wordCount": 1562,
+    "sha256": "889702f0c852bfe09c64c248110fe3ba650cdedf07bd9fc32b8ecc271c90b34c",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

@@ -680,6 +680,18 @@
       "pages": 7,
       "bytes": 1222985,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-053",
+      "articleRoute": "/resources/choose-a-houseplant-in-spanish/",
+      "sourceFile": "editorial/articles/choose-a-houseplant-in-spanish.md",
+      "sourceSha256": "889702f0c852bfe09c64c248110fe3ba650cdedf07bd9fc32b8ecc271c90b34c",
+      "file": "output/pdf/2026-12-06/choose-a-houseplant-in-spanish-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/choose-a-houseplant-in-spanish-workbook-ru.pdf",
+      "sha256": "e7d2b8896d177aed65863b28f2924fa7bb976b487695eac8fc9d4ab5fd77d210",
+      "pages": 7,
+      "bytes": 1247735,
+      "status": "approved_for_web_release"
     }
   ]
 }
