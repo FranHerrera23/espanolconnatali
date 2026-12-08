@@ -2193,5 +2193,48 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-054",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/segobriga-materials-and-uses.md",
+    "route": "/resources/segobriga-materials-and-uses/",
+    "title": "Сегобрига по-испански. Как спросить, из чего сделана вещь и для чего она служила",
+    "titleEs": "Segóbriga en español. Cómo preguntar de qué está hecho un objeto y para qué servía",
+    "description": "На примере Сегобриги учимся спрашивать о материале и назначении предмета по-испански. Пять диалогов и одиннадцать упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-08",
+    "publishedAt": "2026-12-08",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://www.ucm.es/segobriga-fororomano/acerca-de-about",
+      "https://dle.rae.es/poco",
+      "https://commons.wikimedia.org/wiki/File:Anfiteatro_de_Seg%C3%B3briga._Saelices.jpg",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/read-empuries-greek-roman/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "read-empuries-greek-roman.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1140,
+    "sha256": "a0b5973c60528d027c6b67dd3c1232cc1d6c28563d53a0ec6f4989158d8aaf38",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

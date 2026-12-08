@@ -692,6 +692,18 @@
       "pages": 7,
       "bytes": 1247735,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-054",
+      "articleRoute": "/resources/segobriga-materials-and-uses/",
+      "sourceFile": "editorial/articles/segobriga-materials-and-uses.md",
+      "sourceSha256": "a0b5973c60528d027c6b67dd3c1232cc1d6c28563d53a0ec6f4989158d8aaf38",
+      "file": "output/pdf/2026-12-08/segobriga-materials-and-uses-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/segobriga-materials-and-uses-workbook-ru.pdf",
+      "sha256": "4d35e5f7d54f9f0ec9cee79b5c1ac0cfcf162e6979949a4d956edd4fcd08cc65",
+      "pages": 7,
+      "bytes": 1455322,
+      "status": "approved_for_web_release"
     }
   ]
 }
