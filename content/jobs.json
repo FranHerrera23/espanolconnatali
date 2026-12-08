@@ -90,7 +90,7 @@
       "eligibilityGuaranteed": false,
       "publicationDate": "2026-09-17",
       "expiresAt": null,
-      "verificationMethod": "Ficha individual visible. El acceso a la candidatura en SmartRecruiters devuelve HTTP 403. Se conserva la última verificación completa.",
+      "verificationMethod": "Ficha individual visible. SmartRecruiters devolvió HTTP 403 y la prueba de navegador quedó sin formulario.",
       "questionRu": "Два выходных обычно идут подряд?",
       "es": {
         "tasks": "Reservas, check-in y check-out, y atención a huéspedes.",
@@ -148,7 +148,7 @@
       "eligibilityGuaranteed": false,
       "publicationDate": "2026-11-02",
       "expiresAt": "2026-11-08T23:59:59+01:00",
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "questionRu": "За какие группы товаров я буду отвечать в этом отделе?",
       "es": {
         "tasks": "Asesoramiento técnico y elección de herramientas según la necesidad del cliente.",
@@ -204,7 +204,7 @@
       "eligibilityGuaranteed": false,
       "publicationDate": "2026-11-06",
       "expiresAt": "2026-11-16T23:59:59+01:00",
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "questionRu": "Можем пройтись по всем обязанностям?",
       "es": {
         "tasks": "Cobros, devoluciones y consultas sobre pedidos online.",
@@ -253,8 +253,8 @@
       "questionEs": "¿Cómo se calcula el bono y cuándo se abona?",
       "country": "ES",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
       "salary": {
         "min": 1300,
         "max": 1600,
@@ -266,7 +266,7 @@
       "eligibilityGuaranteed": false,
       "publicationDate": "2026-11-20",
       "expiresAt": null,
-      "verificationMethod": "Ficha íntegra del empleador. El botón de esa vacante abre el registro de JOB TODAY.",
+      "verificationMethod": "Ficha individual del empleador y acceso al registro de JOB TODAY desde la candidatura.",
       "questionRu": "Как рассчитывается бонус и когда он выплачивается?",
       "es": {
         "tasks": "Asesoramiento, cortes, coloración y peinados.",
@@ -277,7 +277,7 @@
         "clarify": "Confirmá si el rango es bruto o neto, si los bonos van aparte y el horario."
       },
       "sourceName": "JOB TODAY",
-      "lastCheckedAt": "2026-12-04T11:10:23.942973+03:00",
+      "lastCheckedAt": "2026-12-08T15:56:07.927705+03:00",
       "firstObservedOn": "2026-11-07",
       "verificationPending": false,
       "publicationDateBasis": "visible_source",
@@ -322,7 +322,7 @@
       "experienceRu": "Подтверждаемый опыт маникюра и педикюра.",
       "questionEs": "¿Los materiales los proporciona el salón?",
       "country": "ES",
-      "status": "source_accepting_applications_at_check",
+      "status": "closed",
       "lastCheckedDate": "2026-12-04",
       "sourceReadDate": "2026-12-04",
       "salary": {
@@ -336,7 +336,7 @@
       "eligibilityGuaranteed": false,
       "publicationDate": "2026-10-05",
       "expiresAt": "2026-12-04T20:06:25.727Z",
-      "verificationMethod": "Ficha íntegra del empleador. El botón de esa vacante abre el registro de JOB TODAY.",
+      "verificationMethod": "La ficha individual redirige al perfil general de la empresa, sin candidatura para esta vacante.",
       "questionRu": "Материалы предоставляет салон?",
       "es": {
         "tasks": "Manicura, pedicura, higiene del puesto y atención al cliente.",
@@ -402,7 +402,7 @@
       "expiresAt": "2026-11-26T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -447,9 +447,9 @@
       "questionEs": "¿En qué tienda se desarrollará el trabajo?",
       "questionRu": "В каком магазине будет работа?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:23.943481+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:07.928615+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -458,7 +458,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual y formulario de la misma vacante abiertos sin inicio de sesión.",
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -503,9 +503,9 @@
       "questionEs": "¿Cómo se distribuye el horario partido?",
       "questionRu": "Как распределяется разделённый рабочий день?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:23.943544+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:07.928486+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -514,7 +514,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual y formulario de la misma vacante abiertos sin inicio de sesión.",
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -559,9 +559,9 @@
       "questionEs": "¿Cuántas personas forman el equipo?",
       "questionRu": "Какого размера команда?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:23.943601+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:07.928677+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -570,7 +570,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual y formulario de la misma vacante abiertos sin inicio de sesión.",
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -615,9 +615,9 @@
       "questionEs": "¿Qué zona tendría asignada?",
       "questionRu": "Какую территорию нужно обслуживать?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:25.799805+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:09.645193+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -626,7 +626,7 @@
       "expiresAt": "2026-12-31T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual y formulario de la misma vacante abiertos sin inicio de sesión.",
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -682,7 +682,7 @@
       "expiresAt": "2026-11-23T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -738,7 +738,7 @@
       "expiresAt": "2026-11-23T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "scheduleType": "part",
       "employmentKind": "employment",
       "comparison": {
@@ -794,7 +794,7 @@
       "expiresAt": "2026-11-23T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -850,7 +850,7 @@
       "expiresAt": "2026-11-23T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "scheduleType": "part",
       "employmentKind": "employment",
       "comparison": {
@@ -906,7 +906,7 @@
       "expiresAt": "2026-11-29T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado.",
+      "verificationMethod": "La ficha original devuelve HTTP 410.",
       "scheduleType": "part",
       "employmentKind": "employment",
       "comparison": {
@@ -931,7 +931,7 @@
     {
       "id": "ikea-102954261056",
       "titleRu": "Выкладка товара",
-      "titleEs": "Reponedor/a (30 hrs, mañanas) | IKEA Sabadell",
+      "titleEs": "Reponedor/a (20 hrs, mañanas) | IKEA Sabadell",
       "employer": "IKEA",
       "city": "Sabadell",
       "cityRu": "Сабадель",
@@ -942,46 +942,46 @@
       "country": "ES",
       "sourceUrl": "https://jobs.ikea.com/es/trabajo/barcelona/reponedor-a-30-hrs-mananas-ikea-sabadell/24107/102954261056",
       "sourceName": "IKEA Careers",
-      "tasksRu": "Подготовка заказов, размещение товара и контроль складских запасов.",
-      "conditionsRu": "30 ч · утро. Сумма оплаты не опубликована.",
+      "tasksRu": "Выкладка товара, возврат излишков на склад и помощь с заказами и инвентаризацией.",
+      "conditionsRu": "20 часов в неделю, утренние смены. Для отклика нужна учётная запись IKEA. Вид договора и оплата не указаны.",
       "languagesRu": "Уровень языка не указан.",
       "experienceRu": "Опыт в логистике; готовность работать по утрам.",
-      "clearRu": "Подготовка заказов, размещение товара и контроль складских запасов. 30 ч · утро.",
-      "clarifyRu": "Дни смен, точную оплату и требования к оборудованию.",
+      "clearRu": "Указаны 20 часов в неделю, утренняя работа и опыт в логистике.",
+      "clarifyRu": "Дни смен, тип договора и оплата.",
       "questionEs": "¿Cómo se distribuyen los turnos en la semana?",
       "questionRu": "Как распределяются смены по неделе?",
-      "status": "closed",
-      "lastCheckedDate": "2026-11-08",
-      "sourceReadDate": "2026-11-08",
-      "lastCheckedAt": "2026-11-08T00:32:21+03:00",
+      "status": "source_accepting_applications_at_check",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:10.170807+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
-      "publicationDate": "2026-11-06",
-      "publicationDateBasis": "structured_data",
-      "expiresAt": null,
+      "publicationDate": "2026-12-04",
+      "publicationDateBasis": "visible_page",
+      "expiresAt": "2026-12-14T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "La ficha original devuelve HTTP 404.",
+      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. La solicitud abre el acceso a la cuenta de IKEA.",
       "scheduleType": "part",
       "employmentKind": "employment",
       "comparison": {
         "ru": {
-          "schedule": "30 ч · утро",
+          "schedule": "20 ч · утро",
           "language": "Не указан"
         },
         "es": {
-          "schedule": "30 h · mañanas",
+          "schedule": "20 h · mañanas",
           "language": "No indicado"
         }
       },
       "es": {
-        "tasks": "Preparación de pedidos, ubicación de mercancía y control de stock.",
-        "conditions": "30 h · mañanas. Importe salarial no publicado.",
+        "tasks": "Reposición, devolución de excedentes al almacén y apoyo con preparación de pedidos, control de stock e inventario.",
+        "conditions": "20 horas semanales por la mañana. La candidatura exige cuenta de IKEA. Tipo de contrato y salario sin indicar.",
         "languages": "Nivel de idioma no indicado.",
         "experience": "Experiencia logística y disponibilidad de mañanas.",
-        "clear": "Preparación de pedidos, ubicación de mercancía y control de stock. 30 h · mañanas.",
-        "clarify": "Días de turno, importe salarial y requisitos de maquinaria."
+        "clear": "Indica 20 horas semanales de mañana y experiencia en logística.",
+        "clarify": "Días de turno, modalidad de contrato y salario."
       }
     },
     {
@@ -1399,9 +1399,9 @@
       "questionEs": "¿Cómo se reparten las tareas de importación y exportación?",
       "questionRu": "Как распределены обязанности по импорту и экспорту?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:27.274075+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:11.297982+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -1410,7 +1410,7 @@
       "expiresAt": "2026-12-11T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. Solicitar ahora abre el inicio de sesión de IKEA.",
+      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. La solicitud abre el acceso a la cuenta de IKEA.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -1512,9 +1512,9 @@
       "questionEs": "¿Cuántos días se requiere presencia en la oficina?",
       "questionRu": "Сколько дней нужно быть в офисе?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:27.411340+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:12.971597+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -1523,7 +1523,7 @@
       "expiresAt": "2026-12-14T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. Solicitar ahora abre el inicio de sesión de IKEA.",
+      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. La solicitud abre el acceso a la cuenta de IKEA.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -1571,9 +1571,9 @@
       "questionEs": "¿Cuántos días se requiere presencia en la oficina?",
       "questionRu": "Сколько дней нужно быть в офисе?",
       "status": "source_accepting_applications_at_check",
-      "lastCheckedDate": "2026-12-04",
-      "sourceReadDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:27.412116+03:00",
+      "lastCheckedDate": "2026-12-08",
+      "sourceReadDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:13.472245+03:00",
       "firstObservedOn": "2026-11-08",
       "verificationPending": false,
       "salary": null,
@@ -1582,7 +1582,7 @@
       "expiresAt": "2026-12-14T23:59:59+01:00",
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. Solicitar ahora abre el inicio de sesión de IKEA.",
+      "verificationMethod": "Ficha y plazo cotejados con el puesto exacto en Avature. La solicitud abre el acceso a la cuenta de IKEA.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -1751,7 +1751,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual visible. El acceso a la candidatura en SmartRecruiters devuelve HTTP 403. Se conserva la última verificación completa.",
+      "verificationMethod": "Ficha individual visible. SmartRecruiters devolvió HTTP 403 y la prueba de navegador quedó sin formulario.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -1807,7 +1807,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual visible. El acceso a la candidatura en SmartRecruiters devuelve HTTP 403. Se conserva la última verificación completa.",
+      "verificationMethod": "Ficha individual visible. SmartRecruiters devolvió HTTP 403 y la prueba de navegador quedó sin formulario.",
       "scheduleType": "full",
       "employmentKind": "employment",
       "comparison": {
@@ -1975,7 +1975,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual visible. El acceso a la candidatura en SmartRecruiters devuelve HTTP 403. Se conserva la última verificación completa.",
+      "verificationMethod": "Ficha individual visible. SmartRecruiters devolvió HTTP 403 y la prueba de navegador quedó sin formulario.",
       "scheduleType": "full",
       "employmentKind": "internship",
       "comparison": {
@@ -2031,7 +2031,7 @@
       "expiresAt": null,
       "affiliation": false,
       "eligibilityGuaranteed": false,
-      "verificationMethod": "Ficha individual visible. El acceso a la candidatura en SmartRecruiters devuelve HTTP 403. Se conserva la última verificación completa.",
+      "verificationMethod": "Ficha individual visible. SmartRecruiters devolvió HTTP 403 y la prueba de navegador quedó sin formulario.",
       "scheduleType": "full",
       "employmentKind": "internship",
       "comparison": {
@@ -2107,7 +2107,7 @@
       "lastCheckedAt": "2026-11-27T13:07:00.520045+03:00",
       "sourceReadDate": "2026-11-27",
       "verificationPending": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado."
+      "verificationMethod": "La ficha original devuelve HTTP 410."
     },
     {
       "city": "Málaga",
@@ -2163,7 +2163,7 @@
       "lastCheckedAt": "2026-11-27T13:06:59.589509+03:00",
       "sourceReadDate": "2026-11-27",
       "verificationPending": false,
-      "verificationMethod": "La ficha original devuelve HTTP 410. También venció el plazo indicado."
+      "verificationMethod": "La ficha original devuelve HTTP 410."
     },
     {
       "id": "leroy-8836050",
@@ -2214,12 +2214,12 @@
         "clear": "Indica modalidad de contrato, horas semanales y rotación.",
         "clarify": "Horario concreto, descansos y salario fijo."
       },
-      "lastCheckedDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:11.310737+03:00",
-      "sourceReadDate": "2026-12-04",
+      "lastCheckedDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:16.976851+03:00",
+      "sourceReadDate": "2026-12-08",
       "status": "source_accepting_applications_at_check",
       "verificationPending": false,
-      "verificationMethod": "Ficha original con tareas, ubicación y condiciones. Abre formulario específico sin iniciar sesión."
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión."
     },
     {
       "id": "leroy-8836616",
@@ -2270,12 +2270,12 @@
         "clear": "Indica modalidad de contrato, horas semanales y rotación.",
         "clarify": "Horario concreto, descansos y salario fijo."
       },
-      "lastCheckedDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:11.310380+03:00",
-      "sourceReadDate": "2026-12-04",
+      "lastCheckedDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:16.991920+03:00",
+      "sourceReadDate": "2026-12-08",
       "status": "source_accepting_applications_at_check",
       "verificationPending": false,
-      "verificationMethod": "Ficha original con tareas, ubicación y condiciones. Abre formulario específico sin iniciar sesión."
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión."
     },
     {
       "id": "leroy-8835888",
@@ -2326,12 +2326,12 @@
         "clear": "Indica modalidad de contrato, horas semanales y rotación.",
         "clarify": "Duración de la sustitución, turnos concretos y salario."
       },
-      "lastCheckedDate": "2026-12-04",
-      "lastCheckedAt": "2026-12-04T11:10:11.310822+03:00",
-      "sourceReadDate": "2026-12-04",
+      "lastCheckedDate": "2026-12-08",
+      "lastCheckedAt": "2026-12-08T15:56:17.009256+03:00",
+      "sourceReadDate": "2026-12-08",
       "status": "source_accepting_applications_at_check",
       "verificationPending": false,
-      "verificationMethod": "Ficha original con tareas, ubicación y condiciones. Abre formulario específico sin iniciar sesión."
+      "verificationMethod": "Ficha original individual y formulario específico de la vacante accesibles sin iniciar sesión."
     }
   ],
   "selectionCheckedAt": "2026-11-08T00:32:21+03:00",
