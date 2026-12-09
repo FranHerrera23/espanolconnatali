@@ -2236,5 +2236,49 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-055",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/repair-a-bike-puncture.md",
+    "route": "/resources/repair-a-bike-puncture/",
+    "title": "Как объяснить в веломастерской по-испански, что колесо спускает",
+    "titleEs": "Cómo explicar un pinchazo en un taller de bicicletas",
+    "description": "Как описать спущенное колесо, уточнить ремонт и согласовать цену и срок в испанской веломастерской. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-09",
+    "publishedAt": "2026-12-09",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://dle.rae.es/pinchazo",
+      "https://dle.rae.es/c%C3%A1mara",
+      "https://dle.rae.es/cubierta",
+      "https://commons.wikimedia.org/wiki/File:Reparador_de_bicicletas_en_taller.jpg",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/ask-for-a-clothing-alteration/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "ask-for-a-clothing-alteration.md"
+    ],
+    "wordCount": 1300,
+    "sha256": "a2d1f7b4b76701ddded9e58cd4e504fa6e79d9c6fc8ccd5b475729f6add70c60",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

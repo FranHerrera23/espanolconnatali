@@ -704,6 +704,18 @@
       "pages": 7,
       "bytes": 1455322,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-055",
+      "articleRoute": "/resources/repair-a-bike-puncture/",
+      "sourceFile": "editorial/articles/repair-a-bike-puncture.md",
+      "sourceSha256": "a2d1f7b4b76701ddded9e58cd4e504fa6e79d9c6fc8ccd5b475729f6add70c60",
+      "file": "output/pdf/2026-12-09/repair-a-bike-puncture-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/repair-a-bike-puncture-workbook-ru.pdf",
+      "sha256": "51ee95340d90914a6eb2c7bde0eaec5ee8094d20a9cf964fa2e252f2c5f56e5a",
+      "pages": 7,
+      "bytes": 1520907,
+      "status": "approved_for_web_release"
     }
   ]
 }
