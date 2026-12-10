@@ -716,6 +716,18 @@
       "pages": 7,
       "bytes": 1520907,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-056",
+      "articleRoute": "/resources/buy-fruit-by-weight/",
+      "sourceFile": "editorial/articles/buy-fruit-by-weight.md",
+      "sourceSha256": "f6815445d20cac49449dce811b84c043396e86fe83b4102b955df4545f90dd56",
+      "file": "output/pdf/2026-12-10/buy-fruit-by-weight-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/buy-fruit-by-weight-workbook-ru.pdf",
+      "sha256": "1ada4cc171d902ff8791605822f2f40ca4c65de9a65ac10a61a06d77ca010aa6",
+      "pages": 8,
+      "bytes": 2150132,
+      "status": "approved_for_web_release"
     }
   ]
 }

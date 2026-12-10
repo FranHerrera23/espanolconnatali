@@ -2280,5 +2280,51 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-056",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/buy-fruit-by-weight.md",
+    "route": "/resources/buy-fruit-by-weight/",
+    "title": "Во фруктовой лавке: сколько взять, что выбрать и как уточнить цену",
+    "titleEs": "Cómo comprar fruta al peso en español",
+    "description": "Как попросить фрукты на вес или поштучно, выбрать спелые и уточнить цену. Пять диалогов и двенадцать упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-10",
+    "publishedAt": "2026-12-10",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://dle.rae.es/kilo",
+      "https://dle.rae.es/maduro",
+      "https://dle.rae.es/ojo",
+      "https://dle.rae.es/pera",
+      "https://dle.rae.es/fruta",
+      "https://commons.wikimedia.org/wiki/File:Fruit_Stall_in_Barcelona_Market.jpg",
+      "https://creativecommons.org/licenses/by-sa/3.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/buy-bread-at-a-bakery/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "buy-bread-at-a-bakery.md"
+    ],
+    "wordCount": 1757,
+    "sha256": "f6815445d20cac49449dce811b84c043396e86fe83b4102b955df4545f90dd56",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
