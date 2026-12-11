@@ -728,6 +728,18 @@
       "pages": 8,
       "bytes": 2150132,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-057",
+      "articleRoute": "/resources/compare-two-objects-in-spanish/",
+      "sourceFile": "editorial/batches/2026-12-11/compare-two-objects-in-spanish.md",
+      "sourceSha256": "f22e2b94d2206b423dff22c83a622307b500242532dcb2d9e39b3169465d8fd3",
+      "file": "output/pdf/2026-12-11/compare-two-objects-in-spanish-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/compare-two-objects-in-spanish-workbook-ru.pdf",
+      "sha256": "0928c0b289fbc6a8fbcfc9b838fb47a33c0884928aaadf3e293f6d263a8b1f87",
+      "pages": 6,
+      "bytes": 32064,
+      "status": "approved_for_web_release"
     }
   ]
 }

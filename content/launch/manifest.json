@@ -2326,5 +2326,47 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-057",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-11/compare-two-objects-in-spanish.md",
+    "route": "/resources/compare-two-objects-in-spanish/",
+    "title": "Больше, меньше, такой же: сравниваем две вещи по-испански",
+    "titleEs": "Cómo comparar dos objetos en español",
+    "description": "Как сравнить размер двух вещей, уточнить различие и объяснить свой выбор. Музейная гитара, пять сцен и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-11",
+    "publishedAt": "2026-12-11",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://visitmuseum.gencat.cat/es/museo/museu-de-la-musica-de-barcelona/objeto/guitarra-dels-lleons",
+      "https://www.rae.es/dpd/m%C3%A1s",
+      "https://dle.rae.es/paso"
+    ],
+    "relatedRoutes": [
+      "/resources/tell-what-you-liked-at-an-exhibition/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "tell-what-you-liked-at-an-exhibition.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1720,
+    "sha256": "f22e2b94d2206b423dff22c83a622307b500242532dcb2d9e39b3169465d8fd3",
+    "commercialCta": null,
+    "pillar": "P2",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
