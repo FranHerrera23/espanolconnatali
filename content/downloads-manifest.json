@@ -740,6 +740,18 @@
       "pages": 6,
       "bytes": 32064,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-FR-058",
+      "articleRoute": "/resources/ask-about-luggage-storage/",
+      "sourceFile": "editorial/articles/ask-about-luggage-storage.md",
+      "sourceSha256": "4567685dd013c46da51b11d9c1c138e0ac23b786ec0de3d68cebaa6492977ea7",
+      "file": "output/pdf/2026-12-12/ask-about-luggage-storage-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/ask-about-luggage-storage-workbook-ru.pdf",
+      "sha256": "2184e6e0a76baf01c2d50daeb604d1368bcec511cf997f7a63d4bb1f4e66025d",
+      "pages": 7,
+      "bytes": 1242747,
+      "status": "approved_for_web_release"
     }
   ]
 }

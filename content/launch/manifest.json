@@ -2368,5 +2368,49 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-058",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/articles/ask-about-luggage-storage.md",
+    "route": "/resources/ask-about-luggage-storage/",
+    "title": "Как оставить багаж на хранение и забрать его по-испански",
+    "titleEs": "Cómo preguntar por una consigna de equipaje en español",
+    "description": "Как найти камеру хранения, уточнить размер ячейки и цену и договориться о получении багажа. Пять диалогов и десять упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-12",
+    "publishedAt": "2026-12-12",
+    "updatedAt": null,
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "sourceUrls": [
+      "https://dle.rae.es/consigna",
+      "https://dle.rae.es/taquilla",
+      "https://servicios.museodelprado.es/doclinks/pdf/visita/plano/m/2025/plano_esp.pdf#page=3",
+      "https://commons.wikimedia.org/wiki/File:008_People_with_suitcases_at_Malaga_Airport_train_station_-_Malaga_Airport.jpg",
+      "https://creativecommons.org/licenses/by/3.0/"
+    ],
+    "relatedRoutes": [
+      "/resources/ask-for-directions/",
+      "/resources/ask-for-clarification/"
+    ],
+    "relatedFiles": [
+      "ask-for-directions.md",
+      "ask-for-clarification.md"
+    ],
+    "wordCount": 1246,
+    "sha256": "4567685dd013c46da51b11d9c1c138e0ac23b786ec0de3d68cebaa6492977ea7",
+    "commercialCta": null,
+    "pillar": "P5",
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
