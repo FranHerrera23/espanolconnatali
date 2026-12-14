@@ -2412,5 +2412,58 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-SEASON-2026-01",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/production/fiestas-2026/nochebuena-invitacion.md",
+    "route": "/resources/nochebuena-invitacion/",
+    "title": "Вас пригласили на Nochebuena. Что ответить и что принести?",
+    "titleEs": "Una invitación a Nochebuena: aceptar, llevar algo y agradecer",
+    "description": "Как принять приглашение на рождественский ужин, спросить, что принести, и поблагодарить на следующий день. Диалоги и задания с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-11-28",
+    "publishedAt": "2026-12-14",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-14",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1854,
+    "readingTimeMinutes": 11,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 20,
+    "sha256": "6bbed8d1442b2813513757ce14c836f4306ae53f469fe978699c6fd337c2d0f7",
+    "commercialCta": null,
+    "pillar": "P5",
+    "supportingPillar": "P2",
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/make-plans-in-spanish/"
+    ],
+    "downloadRoute": "/assets/downloads/nochebuena-invitacion-ru.pdf",
+    "sourceUrls": [
+      "https://www.spain.info/es/top/tradiciones-navidad-espana/",
+      "https://dle.rae.es/poco"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "image": "output/instagram/fiestas-2026/assets/escena-01.jpg",
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "make-plans-in-spanish.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

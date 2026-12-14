@@ -752,6 +752,18 @@
       "pages": 7,
       "bytes": 1242747,
       "status": "approved_for_web_release"
+    },
+    {
+      "id": "ECN-SEASON-2026-01",
+      "articleRoute": "/resources/nochebuena-invitacion/",
+      "sourceFile": "editorial/production/fiestas-2026/nochebuena-invitacion.md",
+      "sourceSha256": "6bbed8d1442b2813513757ce14c836f4306ae53f469fe978699c6fd337c2d0f7",
+      "file": "editorial/production/fiestas-2026/nochebuena-invitacion-ru.pdf",
+      "downloadRoute": "/assets/downloads/nochebuena-invitacion-ru.pdf",
+      "pages": 6,
+      "sha256": "3fa679f98cf7162638eea8b2fb726b2f1a3b9eec75448fef779a523e163a071a",
+      "status": "ready_for_web_integration",
+      "bytes": 46837
     }
   ]
 }
