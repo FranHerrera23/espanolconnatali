@@ -764,6 +764,18 @@
       "sha256": "3fa679f98cf7162638eea8b2fb726b2f1a3b9eec75448fef779a523e163a071a",
       "status": "ready_for_web_integration",
       "bytes": 46837
+    },
+    {
+      "id": "ECN-FR-059",
+      "articleRoute": "/resources/read-opening-hours-in-spanish/",
+      "sourceFile": "editorial/batches/2026-12-15/read-opening-hours-in-spanish.md",
+      "sourceSha256": "5cad71a9b22ece3be7edf553e547f9fa044bb9c995e90245080f734b8ee0232e",
+      "file": "output/pdf/2026-12-15/read-opening-hours-in-spanish-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/read-opening-hours-in-spanish-workbook-ru.pdf",
+      "pages": 7,
+      "sha256": "0abd6b578e61c7e4996d23e891b0253879f5125c6aab529cfc7d68a94833272b",
+      "status": "ready_for_web_integration",
+      "bytes": 35866
     }
   ]
 }

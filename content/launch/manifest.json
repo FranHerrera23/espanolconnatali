@@ -2465,5 +2465,59 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-059",
+    "version": "1.2",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-15/read-opening-hours-in-spanish.md",
+    "route": "/resources/read-opening-hours-in-spanish/",
+    "title": "Открыто до шести — а войти ещё можно? Читаем расписание по-испански",
+    "titleEs": "Cómo leer los horarios de apertura en español",
+    "description": "Как прочитать часы работы, заметить праздничное исключение и уточнить время последнего входа. Пять сцен и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-12",
+    "publishedAt": "2026-12-15",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-15",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 2208,
+    "readingTimeMinutes": 11,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 25,
+    "sha256": "5cad71a9b22ece3be7edf553e547f9fa044bb9c995e90245080f734b8ee0232e",
+    "commercialCta": null,
+    "pillar": "P5",
+    "supportingPillar": "P2",
+    "relatedRoutes": [
+      "/resources/choose-a-museum-ticket/",
+      "/resources/ask-for-clarification/"
+    ],
+    "downloadRoute": "/assets/downloads/read-opening-hours-in-spanish-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://www.rae.es/dpd/hora",
+      "https://www.rae.es/dpd/hasta",
+      "https://dle.rae.es/tiempo",
+      "https://artsandculture.google.com/asset/reloj-de-sol-de-baelo-claudia/EwF_lIaNe_UHBQ?hl=es"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "relatedFiles": [
+      "choose-a-museum-ticket.md",
+      "ask-for-clarification.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
