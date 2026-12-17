@@ -101,17 +101,15 @@
     {
       "id": "ECN-FR-007",
       "articleRoute": "/resources/read-spanish/",
-      "sourceFile": "editorial/articles/read-spanish.md",
-      "sourceSha256": "ca439e57da5ebffaf3403ddfd7248de86a3bfc0fb7a22fd6b2a9a64777c40a47",
-      "file": "output/pdf/read-spanish-workbook-ru.pdf",
+      "sourceFile": "editorial/batches/2026-12-09/read-spanish.md",
+      "sourceSha256": "8cdeda6310b2664113fe9b95a3319f4382f0ae4e35df08d28bdfd99f6f408df6",
+      "file": "output/pdf/2026-12-09/read-spanish-workbook-ru.pdf",
       "downloadRoute": "/assets/downloads/read-spanish-workbook-ru.pdf",
-      "sha256": "76356f6f7a85d2ea251c1c7f5c03c9dee8a7fceba86bb6ec03d362c18dd5ccbe",
-      "pages": 4,
-      "status": "ready_for_web_integration_not_published",
-      "contentCheck": "Full PDF text preserved except removed AI disclosure; page count unchanged; 2026-11-07",
-      "visualCheck": "Updated editorial note rendered and visually checked in contact sheets; 2026-11-07",
-      "bytes": 98557,
-      "version": "1.0-editorial-note"
+      "sha256": "276e85e2ba0f7ad995d180a6c9eef21225be38bbe0151f9168dd5fee0984fc14",
+      "pages": 8,
+      "status": "ready_for_web_integration",
+      "bytes": 33603,
+      "version": "2.0"
     },
     {
       "id": "ECN-FR-011",
@@ -776,6 +774,18 @@
       "sha256": "0abd6b578e61c7e4996d23e891b0253879f5125c6aab529cfc7d68a94833272b",
       "status": "ready_for_web_integration",
       "bytes": 35866
+    },
+    {
+      "id": "ECN-FR-060",
+      "articleRoute": "/resources/borrow-and-return-an-item/",
+      "sourceFile": "editorial/batches/2026-12-16/borrow-and-return-an-item.md",
+      "sourceSha256": "070125b423f6046193b7c32239971a4a25d7d8f5f0f4eaf2a63effd085ab86c7",
+      "file": "output/pdf/2026-12-16/borrow-and-return-an-item-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/borrow-and-return-an-item-workbook-ru.pdf",
+      "pages": 7,
+      "sha256": "b4d058e68f5a8736ff39525d92cf94164b8e50e42761ff09d70894b5a25e0686",
+      "status": "ready_for_web_integration",
+      "bytes": 35249
     }
   ]
 }

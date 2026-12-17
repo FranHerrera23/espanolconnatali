@@ -307,14 +307,14 @@
   },
   {
     "id": "ECN-FR-007",
-    "version": "1.0",
+    "version": "2.0",
     "status": "published",
     "language": "ru",
-    "sourceFile": "editorial/articles/read-spanish.md",
+    "sourceFile": "editorial/batches/2026-12-09/read-spanish.md",
     "route": "/resources/read-spanish/",
     "routeStatus": "proposed",
-    "title": "Как читать по-испански: буквы, звуки и ударение",
-    "description": "Первые правила чтения, ударение и региональные варианты; письменные задания с ответами.",
+    "title": "Как читать по-испански: буквы, сочетания и ударение",
+    "description": "Пять учебных сцен, 14 заданий с ответами: hola, queso, guitarra, café и просьба повторить слово медленнее.",
     "author": {
       "type": "Organization",
       "name": "Редакция Español con Natali"
@@ -322,32 +322,35 @@
     "humanReviewer": null,
     "preparedAt": "2026-11-03",
     "publishedAt": "2026-11-03",
-    "updatedAt": null,
+    "updatedAt": "2026-12-17",
     "canonicalOrigin": "https://www.espanolconnatali.com",
     "publicationExecuted": true,
-    "wordCount": 642,
+    "wordCount": 1893,
     "sourceUrls": [
       "https://www.rae.es/dpd/h",
-      "https://www.rae.es/dpd/b",
-      "https://www.rae.es/dpd/c",
       "https://www.rae.es/dpd/q",
       "https://www.rae.es/dpd/g",
-      "https://www.rae.es/dpd/r",
-      "https://www.rae.es/dpd/seseo",
-      "https://www.rae.es/dpd/tilde"
+      "https://www.rae.es/dpd/c",
+      "https://www.rae.es/dpd/ll",
+      "https://www.rae.es/dpd/tilde",
+      "https://dle.rae.es/paso",
+      "https://visitmuseum.gencat.cat/es/museo/museu-de-la-musica-de-barcelona/objeto/guitarra-dels-lleons"
     ],
     "relatedFiles": [
       "introduce-yourself.md"
     ],
     "commercialCta": null,
-    "sha256": "ca439e57da5ebffaf3403ddfd7248de86a3bfc0fb7a22fd6b2a9a64777c40a47",
+    "sha256": "8cdeda6310b2664113fe9b95a3319f4382f0ae4e35df08d28bdfd99f6f408df6",
     "editorialApproval": {
       "by": "Fran",
       "source": "Aprobación expresa en este chat: Excelente. Aprobados; hay que salir live con esto.",
       "date": "2026-11-03",
       "scope": "Aprobado para publicación por responsable web. Natali leerá después de salir live; no revisión humana de Natali atribuida."
     },
-    "publicUrl": "https://www.espanolconnatali.com/resources/read-spanish/"
+    "publicUrl": "https://www.espanolconnatali.com/resources/read-spanish/",
+    "readingTimeMinutes": 9,
+    "estimatedPracticeMinutes": 25,
+    "downloadRoute": "/assets/downloads/read-spanish-workbook-ru.pdf"
   },
   {
     "id": "ECN-FR-011",
@@ -2512,6 +2515,60 @@
     "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
     "relatedFiles": [
       "choose-a-museum-ticket.md",
+      "ask-for-clarification.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
+  },
+  {
+    "id": "ECN-FR-060",
+    "version": "1.1",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-16/borrow-and-return-an-item.md",
+    "route": "/resources/borrow-and-return-an-item/",
+    "title": "Можно одолжить? Просим вещь на время и договариваемся, как её вернуть",
+    "titleEs": "Cómo pedir algo prestado y acordar la devolución",
+    "description": "Как попросить вещь на время, уточнить срок, спокойно принять отказ и вернуть с благодарностью. Пять сцен и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-16",
+    "publishedAt": "2026-12-17",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-17",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 2202,
+    "readingTimeMinutes": 12,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 25,
+    "sha256": "070125b423f6046193b7c32239971a4a25d7d8f5f0f4eaf2a63effd085ab86c7",
+    "commercialCta": null,
+    "pillar": "P5",
+    "supportingPillar": "P2",
+    "relatedRoutes": [
+      "/resources/make-plans-in-spanish/",
+      "/resources/ask-for-clarification/"
+    ],
+    "downloadRoute": "/assets/downloads/borrow-and-return-an-item-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/prestar",
+      "https://dle.rae.es/devolver",
+      "https://adesse.uvigo.es/data/verbos.php?verbo=PRESTAR",
+      "https://dle.rae.es/apuro"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "relatedFiles": [
+      "make-plans-in-spanish.md",
       "ask-for-clarification.md"
     ],
     "editorialApproval": {
