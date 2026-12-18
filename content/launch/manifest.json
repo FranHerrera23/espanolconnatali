@@ -2576,5 +2576,62 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-SEASON-2026-02",
+    "version": "1.1",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/production/fiestas-2026/nochevieja-uvas-brindis.md",
+    "route": "/resources/nochevieja-uvas-brindis/",
+    "title": "Новый год по-испански: когда начинать с винограда и что сказать после",
+    "titleEs": "Nochevieja: cuartos, campanadas y palabras propias",
+    "description": "Когда начинать с винограда, как произнести короткий тост и ответить на поздравление 1 января. Испанские фразы, игры и ответы.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-11-28",
+    "publishedAt": "2026-12-18",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-18",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1780,
+    "readingTimeMinutes": 10,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 20,
+    "sha256": "4a34843052d6ae988e5bc9828d3b5522c25dc1f0969aecd8920f9a058328ca43",
+    "commercialCta": null,
+    "pillar": "P5",
+    "supportingPillar": "P2",
+    "relatedRoutes": [
+      "/resources/keep-a-conversation-going/"
+    ],
+    "downloadRoute": "/assets/downloads/nochevieja-uvas-brindis-ru.pdf",
+    "sourceUrls": [
+      "https://www.spain.info/es/descubrir-espana/nochevieja-espana/",
+      "https://www.antena3.com/campanadas/que-pasa-equivocas-uvas-cuantas-toman-cuando-empezar-como-llevar-ritmo-cuatro-campanadas_202612096b197a771a01822aa0b9f2f6.html",
+      "https://www.rtve.es/rtve/20201226/campanadas-campanadas-tve/1992566.shtml",
+      "https://www.rtve.es/play/noticias/20191231/alcantara-dan-comienzo-a-campanadas-2020/1994629.shtml",
+      "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/m2_sevilla/minimo_11.htm"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "image": "output/instagram/fiestas-2026/assets/escena-04.jpg",
+    "revisedAt": "2026-12-13",
+    "revisionReason": "Two inaccessible source links replaced with verified original publications; no new seasonal article. Prepared28/11 and reservation18/12 preserved.",
+    "relatedFiles": [
+      "keep-a-conversation-going.md",
+      "nochebuena-invitacion.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

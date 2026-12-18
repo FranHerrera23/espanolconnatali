@@ -786,6 +786,20 @@
       "sha256": "b4d058e68f5a8736ff39525d92cf94164b8e50e42761ff09d70894b5a25e0686",
       "status": "ready_for_web_integration",
       "bytes": 35249
+    },
+    {
+      "id": "ECN-SEASON-2026-02",
+      "articleRoute": "/resources/nochevieja-uvas-brindis/",
+      "sourceFile": "editorial/production/fiestas-2026/nochevieja-uvas-brindis.md",
+      "sourceSha256": "4a34843052d6ae988e5bc9828d3b5522c25dc1f0969aecd8920f9a058328ca43",
+      "file": "editorial/production/fiestas-2026/nochevieja-uvas-brindis-ru.pdf",
+      "downloadRoute": "/assets/downloads/nochevieja-uvas-brindis-ru.pdf",
+      "pages": 6,
+      "sha256": "fb150b46d805acd10ac5a202061093d71f63300c19c34b065dc7eb2aa16004f0",
+      "status": "ready_for_web_integration",
+      "version": "1.1",
+      "revisedAt": "2026-12-13",
+      "bytes": 49274
     }
   ]
 }
