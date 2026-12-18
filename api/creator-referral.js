@@ -1,3 +1,5 @@
+import { campaignParameters, appendCampaign } from '../lib/campaign-attribution.mjs';
+
 const gumroad = 'https://espanolconnatali.gumroad.com/l/espanol-desde-cero-campus';
 const validRef = /^c-[a-z0-9]{10,24}$/;
 
@@ -32,6 +34,7 @@ export default function handler(req, res) {
   const ref = query.getAll('ref').length === 1 ? query.get('ref') : null;
   const { active, checkout } = creatorCheckout(ref, process.env.COURSE_CREATOR_REFERRALS);
   if (query.get('checkout') === '1') {
+    appendCampaign(checkout, campaignParameters(query));
     res.setHeader('Location', checkout.href);
     res.statusCode = 302;
     return res.end();
