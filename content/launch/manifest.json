@@ -2633,5 +2633,58 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-061",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-19/adjust-volume-in-spanish.md",
+    "route": "/resources/adjust-volume-in-spanish/",
+    "title": "Можно чуть тише? Просим изменить громкость",
+    "titleEs": "Cómo pedir que cambien el volumen en español",
+    "description": "Как по-испански попросить изменить громкость, проверить звук и договориться: пять сцен и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-19",
+    "publishedAt": "2026-12-20",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-20",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 2130,
+    "readingTimeMinutes": 12,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 25,
+    "sha256": "7fcf1c50a30f2501da267f1ac545e377be2d64a395918d986a9e3dcf4c180367",
+    "commercialCta": null,
+    "pillar": "P2",
+    "supportingPillar": "P5",
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/ask-for-a-music-recommendation/"
+    ],
+    "downloadRoute": "/assets/downloads/adjust-volume-in-spanish-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/volumen",
+      "https://dle.rae.es/o%C3%ADdo",
+      "https://www.man.es/man/actividades/pieza-mes/historico/2019/cornicen.html"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "ask-for-a-music-recommendation.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

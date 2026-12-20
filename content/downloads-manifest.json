@@ -800,6 +800,18 @@
       "version": "1.1",
       "revisedAt": "2026-12-13",
       "bytes": 49274
+    },
+    {
+      "id": "ECN-FR-061",
+      "articleRoute": "/resources/adjust-volume-in-spanish/",
+      "sourceFile": "editorial/batches/2026-12-19/adjust-volume-in-spanish.md",
+      "sourceSha256": "7fcf1c50a30f2501da267f1ac545e377be2d64a395918d986a9e3dcf4c180367",
+      "file": "output/pdf/2026-12-19/adjust-volume-in-spanish-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/adjust-volume-in-spanish-workbook-ru.pdf",
+      "pages": 6,
+      "sha256": "797ca41f71f36de22e76b329c4fa35b9b4aadd61dbf7954c8161d2a64a3a80a4",
+      "status": "ready_for_web_integration",
+      "bytes": 32139
     }
   ]
 }
