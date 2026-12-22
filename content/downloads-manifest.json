@@ -812,6 +812,18 @@
       "sha256": "797ca41f71f36de22e76b329c4fa35b9b4aadd61dbf7954c8161d2a64a3a80a4",
       "status": "ready_for_web_integration",
       "bytes": 32139
+    },
+    {
+      "id": "ECN-FR-062",
+      "articleRoute": "/resources/confirm-a-postponed-event/",
+      "sourceFile": "editorial/batches/2026-12-22/confirm-a-postponed-event.md",
+      "sourceSha256": "1b3954edd48ec45a87afdc4dd23216bea62a066bc125b4503148b7aeca8b8e2e",
+      "file": "output/pdf/2026-12-22/confirm-a-postponed-event-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/confirm-a-postponed-event-workbook-ru.pdf",
+      "pages": 7,
+      "sha256": "f712a921ffdd27de354f58f0a120e0bc538fabe9981a01bf0621294f42987e92",
+      "status": "ready_for_web_integration",
+      "bytes": 34960
     }
   ]
 }

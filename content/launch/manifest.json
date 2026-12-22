@@ -2686,5 +2686,58 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-062",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-22/confirm-a-postponed-event.md",
+    "route": "/resources/confirm-a-postponed-event/",
+    "title": "Мероприятие отменили или перенесли? Уточняем новые планы по-испански",
+    "titleEs": "Cómo confirmar si un evento se ha aplazado o cancelado",
+    "description": "Как понять, отменено ли мероприятие, уточнить новую дату, время, место и судьбу билета. Пять ситуаций и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-22",
+    "publishedAt": "2026-12-22",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-22",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 2107,
+    "readingTimeMinutes": 12,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 25,
+    "sha256": "1b3954edd48ec45a87afdc4dd23216bea62a066bc125b4503148b7aeca8b8e2e",
+    "commercialCta": null,
+    "pillar": "P2",
+    "supportingPillar": "P5",
+    "relatedRoutes": [
+      "/resources/make-plans-in-spanish/",
+      "/resources/read-opening-hours-in-spanish/"
+    ],
+    "downloadRoute": "/assets/downloads/confirm-a-postponed-event-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/aplazar",
+      "https://dle.rae.es/cancelar",
+      "https://dle.rae.es/suspender"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "relatedFiles": [
+      "make-plans-in-spanish.md",
+      "read-opening-hours-in-spanish.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
