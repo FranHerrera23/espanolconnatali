@@ -824,6 +824,18 @@
       "sha256": "f712a921ffdd27de354f58f0a120e0bc538fabe9981a01bf0621294f42987e92",
       "status": "ready_for_web_integration",
       "bytes": 34960
+    },
+    {
+      "id": "ECN-FR-063",
+      "articleRoute": "/resources/ask-for-gift-wrapping/",
+      "sourceFile": "editorial/batches/2026-12-23/ask-for-gift-wrapping.md",
+      "sourceSha256": "047c8b9e752eee4d4f8d5e17ddafcb9e1823241fd3e57e46425a26e460cc4429",
+      "file": "output/pdf/2026-12-23/ask-for-gift-wrapping-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/ask-for-gift-wrapping-workbook-ru.pdf",
+      "pages": 7,
+      "sha256": "fed1224afbb3dada3af3cb9a32cc554f88d8579096b47961bdc2c7ec82f1d08b",
+      "status": "ready_for_web_integration",
+      "bytes": 35140
     }
   ]
 }

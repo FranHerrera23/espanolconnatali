@@ -2739,5 +2739,59 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-063",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-23/ask-for-gift-wrapping.md",
+    "route": "/resources/ask-for-gift-wrapping/",
+    "title": "Как попросить упаковать подарок по-испански",
+    "titleEs": "Cómo pedir envolver una compra para regalo",
+    "description": "Как попросить подарочную упаковку, выбрать бумагу, уточнить цену и получить отдельные свёртки. Пять ситуаций и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-23",
+    "publishedAt": "2026-12-23",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-23",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 2177,
+    "readingTimeMinutes": 12,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 25,
+    "sha256": "047c8b9e752eee4d4f8d5e17ddafcb9e1823241fd3e57e46425a26e460cc4429",
+    "commercialCta": null,
+    "pillar": "P2",
+    "supportingPillar": "P5",
+    "relatedRoutes": [
+      "/resources/return-or-exchange-a-purchase/",
+      "/resources/choose-a-book-in-spanish/"
+    ],
+    "downloadRoute": "/assets/downloads/ask-for-gift-wrapping-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/envolver",
+      "https://dle.rae.es/lazo",
+      "https://dle.rae.es/embalar",
+      "https://dle.rae.es/regalo"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "relatedFiles": [
+      "return-or-exchange-a-purchase.md",
+      "choose-a-book-in-spanish.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
