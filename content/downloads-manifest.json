@@ -836,6 +836,18 @@
       "sha256": "fed1224afbb3dada3af3cb9a32cc554f88d8579096b47961bdc2c7ec82f1d08b",
       "status": "ready_for_web_integration",
       "bytes": 35140
+    },
+    {
+      "id": "ECN-FR-064",
+      "articleRoute": "/resources/ask-to-charge-a-phone/",
+      "sourceFile": "editorial/batches/2026-12-24/ask-to-charge-a-phone.md",
+      "sourceSha256": "97ae0d5da3a793c090b8ede34193c3b666e6ce2380ee68a22d184992239a7066",
+      "file": "output/pdf/2026-12-24/ask-to-charge-a-phone-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/ask-to-charge-a-phone-workbook-ru.pdf",
+      "pages": 6,
+      "sha256": "1f14ebc5163f4f28520d5be584ec73ce2384b39435bed5e8a566f17a5cc34402",
+      "status": "ready_for_web_integration",
+      "bytes": 31005
     }
   ]
 }

@@ -2793,5 +2793,58 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-064",
+    "version": "1.0",
+    "status": "approved_for_publication",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-24/ask-to-charge-a-phone.md",
+    "route": "/resources/ask-to-charge-a-phone/",
+    "title": "Как попросить зарядить телефон по-испански",
+    "titleEs": "Cómo pedir cargar el móvil en español",
+    "description": "Как найти розетку, попросить зарядить телефон и договориться, если нет кабеля. Пять ситуаций и двенадцать заданий с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-24",
+    "publishedAt": "2026-12-24",
+    "updatedAt": null,
+    "proposedPublicationDate": "2026-12-24",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1855,
+    "readingTimeMinutes": 10,
+    "readingTimeMethod": "Editorial estimate at 180 words/minute; excludes practice time",
+    "estimatedPracticeMinutes": 25,
+    "sha256": "97ae0d5da3a793c090b8ede34193c3b666e6ce2380ee68a22d184992239a7066",
+    "commercialCta": null,
+    "pillar": "P2",
+    "supportingPillar": "P5",
+    "relatedRoutes": [
+      "/resources/borrow-and-return-an-item/",
+      "/resources/make-plans-in-spanish/"
+    ],
+    "downloadRoute": "/assets/downloads/ask-to-charge-a-phone-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/enchufe",
+      "https://dle.rae.es/cargador",
+      "https://dle.rae.es/cargar"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "schemaNote": "Use actual first live date, not proposed date. No fictitious ratings or review approval; do not add HowTo or FAQ solely for rich results.",
+    "relatedFiles": [
+      "borrow-and-return-an-item.md",
+      "make-plans-in-spanish.md"
+    ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
