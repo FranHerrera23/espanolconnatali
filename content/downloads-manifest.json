@@ -217,18 +217,14 @@
     {
       "id": "ECN-FR-013",
       "articleRoute": "/resources/gustar/",
-      "sourceFile": "editorial/articles/gustar.md",
-      "sourceSha256": "753abd3eb2fcd669312eb794d0ad8f3e73ffdb8304f69e5afb0afbb4aa59afa7",
-      "file": "output/pdf/2026-11-04/gustar-workbook-ru.pdf",
+      "sourceFile": "editorial/batches/2026-12-25/gustar.md",
+      "sourceSha256": "0b8b424796be5cd4646e2b03e49993765f09b19b08123380568c547bfec11e78",
+      "file": "output/pdf/2026-12-25/gustar-workbook-ru.pdf",
       "downloadRoute": "/assets/downloads/gustar-workbook-ru.pdf",
-      "sha256": "1586b5e71bc87b1b07c0764c83320ed0a3a55740a82373cb79bfd52440d32805",
-      "pages": 4,
-      "status": "approved_for_web_release",
-      "contentCheck": "Full PDF text preserved except removed AI disclosure; page count unchanged; 2026-11-07",
-      "visualCheck": "Updated editorial note rendered and visually checked in contact sheets; 2026-11-07",
-      "visualEvidence": "editorial/batches/2026-11-04/qa/pdf/ECN-FR-013.jpg",
-      "version": "1.2-editorial-note",
-      "bytes": 97355
+      "pages": 11,
+      "sha256": "0a4b7c32900d377592cf94f7b5b42af2a798f214db5c19da74e02c0e488ac5de",
+      "status": "ready_for_web_integration",
+      "bytes": 60644
     },
     {
       "id": "ECN-FR-018",
@@ -848,6 +844,18 @@
       "sha256": "1f14ebc5163f4f28520d5be584ec73ce2384b39435bed5e8a566f17a5cc34402",
       "status": "ready_for_web_integration",
       "bytes": 31005
+    },
+    {
+      "id": "ECN-FR-065",
+      "articleRoute": "/resources/ask-for-a-recipe-in-spanish/",
+      "sourceFile": "editorial/batches/2026-12-25/ask-for-a-recipe-in-spanish.md",
+      "sourceSha256": "25d40ddd91072c56848fe5490f29c9dc40d45b3bb9472b0eaf583a15f3bf6205",
+      "file": "output/pdf/2026-12-25/ask-for-a-recipe-in-spanish-workbook-ru.pdf",
+      "downloadRoute": "/assets/downloads/ask-for-a-recipe-in-spanish-workbook-ru.pdf",
+      "pages": 9,
+      "sha256": "47d46ae7f23ad96533fe693eec69a76c80957bd2a2996e4a4bef4b5c8c24d4b4",
+      "status": "ready_for_web_integration",
+      "bytes": 58306
     }
   ]
 }

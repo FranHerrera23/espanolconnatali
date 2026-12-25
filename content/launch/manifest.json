@@ -676,47 +676,53 @@
   },
   {
     "id": "ECN-FR-013",
-    "version": "1.0",
-    "status": "approved_for_publication",
+    "version": "2.1",
     "language": "ru",
-    "sourceFile": "editorial/articles/gustar.md",
+    "sourceFile": "editorial/batches/2026-12-25/gustar.md",
     "route": "/resources/gustar/",
-    "routeStatus": "proposed_not_live",
-    "title": "Gustar: когда говорить me gusta, а когда me gustan",
-    "description": "Me gusta и me gustan: согласование, вопросы и практика.",
+    "title": "Gustar. Когда сказать me gusta, а когда me gustan",
+    "titleEs": "Cómo expresar gustos y responder a otra persona",
+    "seoTitle": "Gustar в испанском языке. Me gusta или me gustan?",
+    "description": "Когда выбрать me gusta или me gustan, как спросить о вкусах подруги и ответить «мне тоже». Пять разговоров и 12 заданий с объяснениями.",
     "author": {
       "type": "Organization",
       "name": "Редакция Español con Natali"
     },
     "humanReviewer": null,
-    "preparedAt": "2026-11-04",
-    "publishedAt": "2026-11-05",
-    "updatedAt": null,
+    "preparedAt": "2026-12-02",
     "canonicalOrigin": "https://www.espanolconnatali.com",
-    "wordCount": 774,
-    "sourceUrls": [
-      "https://www.rae.es/dpd/gustar",
-      "https://www.fundeu.es/consulta/concordancia-de-numero-1085/"
+    "wordCount": 2549,
+    "readingTimeMinutes": 15,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "0b8b424796be5cd4646e2b03e49993765f09b19b08123380568c547bfec11e78",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/te-quiero-te-amo-me-gustas/",
+      "/resources/keep-a-conversation-going/"
     ],
     "relatedFiles": [
       "te-quiero-te-amo-me-gustas.md",
-      "spanish-articles.md",
       "keep-a-conversation-going.md"
     ],
-    "commercialCta": null,
-    "sha256": "753abd3eb2fcd669312eb794d0ad8f3e73ffdb8304f69e5afb0afbb4aa59afa7",
+    "downloadRoute": "/assets/downloads/gustar-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://www.rae.es/dpd/gustar",
+      "https://www.fundeu.es/consulta/concordancia-de-numero-1085/",
+      "https://cvc.cervantes.es/lengua/biblioteca_fraseologica/m2_sevilla/minimo_17.htm"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P3",
+    "publishedAt": "2026-11-05",
+    "updatedAt": "2026-12-25",
     "editorialApproval": {
       "by": "Fran",
-      "date": "2026-11-05",
-      "source": "Autorización expresa de publicación en el chat web."
-    },
-    "pillar": "P3",
-    "titleEs": "Gustar",
-    "relatedRoutes": [
-      "/resources/te-quiero-te-amo-me-gustas/",
-      "/resources/spanish-articles/",
-      "/resources/keep-a-conversation-going/"
-    ]
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   },
   {
     "status": "approved_for_publication",
@@ -2841,6 +2847,61 @@
       "borrow-and-return-an-item.md",
       "make-plans-in-spanish.md"
     ],
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
+  },
+  {
+    "id": "ECN-FR-065",
+    "version": "1.0",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-25/ask-for-a-recipe-in-spanish.md",
+    "route": "/resources/ask-for-a-recipe-in-spanish/",
+    "title": "Как попросить рецепт по-испански",
+    "titleEs": "Cómo pedir una receta en español y aclarar las cantidades",
+    "seoTitle": "Как попросить рецепт по-испански и уточнить количество",
+    "description": "Как попросить рецепт у подруги, узнать состав соуса и понять ответ «a ojo». Пять диалогов и 12 заданий с разбором. Открытый PDF.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-25",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 2120,
+    "readingTimeMinutes": 12,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "25d40ddd91072c56848fe5490f29c9dc40d45b3bb9472b0eaf583a15f3bf6205",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/nochebuena-invitacion/",
+      "/resources/gustar/"
+    ],
+    "relatedFiles": [
+      "nochebuena-invitacion.md",
+      "gustar.md"
+    ],
+    "downloadRoute": "/assets/downloads/ask-for-a-recipe-in-spanish-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://www.mnat.cat/documents/4517897745morterrecepta-mnat.pdf",
+      "https://dle.rae.es/receta",
+      "https://dle.rae.es/pasar",
+      "https://dle.rae.es/llevar",
+      "https://dle.rae.es/cucharada",
+      "https://dle.rae.es/pizca",
+      "https://dle.rae.es/ojo",
+      "https://www.elespanol.com/cocinillas/cocinar/20160630/aprender-cocinar-sin-usar-bascula-utensilios-medir/136487159_0.html"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P2",
+    "publishedAt": "2026-12-25",
+    "updatedAt": null,
     "editorialApproval": {
       "by": "Fran",
       "date": "2026-11-10",
