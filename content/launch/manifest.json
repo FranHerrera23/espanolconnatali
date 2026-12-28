@@ -2907,5 +2907,55 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-066",
+    "version": "1.0",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-28/ask-about-board-game-rules.md",
+    "route": "/resources/ask-about-board-game-rules/",
+    "title": "Как спросить правила настольной игры по-испански",
+    "titleEs": "Cómo preguntar las reglas de un juego de mesa en español",
+    "seoTitle": "Как спросить правила настольной игры по-испански",
+    "description": "Как попросить показать ход, уточнить очередь и узнать, что делать при ничьей. Пять диалогов и 12 упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-28",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1688,
+    "readingTimeMinutes": 10,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "938ae50a92e0c6a0b87ec8e2912a470591772575ba93d3936a317f246487084a",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/make-plans-in-spanish/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "make-plans-in-spanish.md"
+    ],
+    "downloadRoute": "/assets/downloads/ask-about-board-game-rules-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/turno",
+      "https://dle.rae.es/tocar",
+      "https://devirinvestments.s3.eu-west-1.amazonaws.com/media/8436017225761-Rules-ES-1.pdf"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P2",
+    "publishedAt": "2026-12-28",
+    "updatedAt": null,
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

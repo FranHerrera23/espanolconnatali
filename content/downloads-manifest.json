@@ -856,6 +856,18 @@
       "sha256": "47d46ae7f23ad96533fe693eec69a76c80957bd2a2996e4a4bef4b5c8c24d4b4",
       "status": "ready_for_web_integration",
       "bytes": 58306
+    },
+    {
+      "id": "ECN-FR-066",
+      "articleRoute": "/resources/ask-about-board-game-rules/",
+      "downloadRoute": "/assets/downloads/ask-about-board-game-rules-workbook-ru.pdf",
+      "file": "output/pdf/2026-12-28/ask-about-board-game-rules-workbook-ru.pdf",
+      "sourceSha256": "938ae50a92e0c6a0b87ec8e2912a470591772575ba93d3936a317f246487084a",
+      "sourceFile": "editorial/batches/2026-12-28/ask-about-board-game-rules.md",
+      "sha256": "470ae7b4cc6d9279dd9827461d1ecb6cef89f44a21d2a61bc0fa052a8fc0d942",
+      "pages": 9,
+      "bytes": 53409,
+      "status": "ready_for_web_integration"
     }
   ]
 }
