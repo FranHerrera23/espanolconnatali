@@ -2957,5 +2957,55 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-067",
+    "version": "1.0",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-29/ask-at-the-dry-cleaner.md",
+    "route": "/resources/ask-at-the-dry-cleaner/",
+    "title": "Как сдать одежду в химчистку по-испански",
+    "titleEs": "Cómo dejar ropa en la tintorería y acordar la recogida",
+    "seoTitle": "Как сдать одежду в химчистку по-испански",
+    "description": "Как описать пятно, уточнить цену и договориться о выдаче. Пять диалогов и 12 упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-29",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1472,
+    "readingTimeMinutes": 10,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "4e23e18131c9e3ef850cfdcb1218bb73a7f8627144d4fec901308bf700c2e506",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/describe-a-lost-item/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "describe-a-lost-item.md"
+    ],
+    "downloadRoute": "/assets/downloads/ask-at-the-dry-cleaner-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/tintorer%C3%ADa",
+      "https://dle.rae.es/mancha",
+      "https://www.pressto.es/faqs/"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P2",
+    "publishedAt": "2026-12-29",
+    "updatedAt": null,
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

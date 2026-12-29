@@ -868,6 +868,18 @@
       "pages": 9,
       "bytes": 53409,
       "status": "ready_for_web_integration"
+    },
+    {
+      "id": "ECN-FR-067",
+      "articleRoute": "/resources/ask-at-the-dry-cleaner/",
+      "downloadRoute": "/assets/downloads/ask-at-the-dry-cleaner-workbook-ru.pdf",
+      "file": "output/pdf/2026-12-29/ask-at-the-dry-cleaner-workbook-ru.pdf",
+      "sourceSha256": "4e23e18131c9e3ef850cfdcb1218bb73a7f8627144d4fec901308bf700c2e506",
+      "sourceFile": "editorial/batches/2026-12-29/ask-at-the-dry-cleaner.md",
+      "sha256": "0beed870fdea9ab24e56338a7791a25234606558695dad7aeb27cc2dc0e3e4eb",
+      "pages": 9,
+      "bytes": 51382,
+      "status": "ready_for_web_integration"
     }
   ]
 }
