@@ -880,6 +880,18 @@
       "pages": 9,
       "bytes": 51382,
       "status": "ready_for_web_integration"
+    },
+    {
+      "id": "ECN-FR-068",
+      "articleRoute": "/resources/split-the-restaurant-bill/",
+      "downloadRoute": "/assets/downloads/split-the-restaurant-bill-workbook-ru.pdf",
+      "file": "output/pdf/2026-12-31/split-the-restaurant-bill-workbook-ru.pdf",
+      "sourceSha256": "c59865da368c89f31947c4728e80411ea8b17d87efedacad8751f281e4d010ed",
+      "sourceFile": "editorial/batches/2026-12-31/split-the-restaurant-bill.md",
+      "sha256": "e95c4e1a553a80e2a0c4d729860a3a58dc42e7caa64266785f39a3277d735fe5",
+      "pages": 9,
+      "bytes": 50826,
+      "status": "ready_for_web_integration"
     }
   ]
 }

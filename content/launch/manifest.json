@@ -3007,5 +3007,55 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-068",
+    "version": "1.0",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2026-12-31/split-the-restaurant-bill.md",
+    "route": "/resources/split-the-restaurant-bill/",
+    "title": "Как попросить счёт и разделить его по-испански",
+    "titleEs": "Cómo pedir la cuenta y dividirla en español",
+    "seoTitle": "Как попросить счёт и разделить его по-испански",
+    "description": "Как попросить счёт, договориться о долях и уточнить лишнюю позицию. Пять диалогов и 12 упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2026-12-31",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1365,
+    "readingTimeMinutes": 10,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "c59865da368c89f31947c4728e80411ea8b17d87efedacad8751f281e4d010ed",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/order-tapas-and-raciones/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "order-tapas-and-raciones.md"
+    ],
+    "downloadRoute": "/assets/downloads/split-the-restaurant-bill-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/cuenta",
+      "https://dle.rae.es/escote",
+      "https://dle.rae.es/invitar"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P2",
+    "publishedAt": "2026-12-31",
+    "updatedAt": null,
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
