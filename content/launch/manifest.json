@@ -225,14 +225,14 @@
   },
   {
     "id": "ECN-FR-006",
-    "version": "1.0",
+    "version": "2.1",
     "status": "published",
     "language": "ru",
-    "sourceFile": "editorial/articles/spanish-from-zero.md",
+    "sourceFile": "editorial/drafts/from-zero-v2/spanish-from-zero.md",
     "route": "/resources/spanish-from-zero/",
     "routeStatus": "proposed",
-    "title": "Испанский с нуля: понятный маршрут для русскоязычных",
-    "description": "Маршрут от первых реплик до самостоятельной проверки: чтение, знакомство, грамматика и уточнения.",
+    "title": "Испанский с нуля: маршрут от первой фразы до маленького разговора",
+    "description": "Пять ситуаций для первых разговоров: представиться, уточнить вопрос, изменить заказ и договориться о встрече. Двенадцать заданий с объяснениями.",
     "author": {
       "type": "Organization",
       "name": "Редакция Español con Natali"
@@ -240,32 +240,45 @@
     "humanReviewer": null,
     "preparedAt": "2026-11-03",
     "publishedAt": "2026-11-03",
-    "updatedAt": null,
+    "updatedAt": "2026-12-31",
     "canonicalOrigin": "https://www.espanolconnatali.com",
     "publicationExecuted": true,
-    "wordCount": 588,
+    "wordCount": 2221,
     "sourceUrls": [
+      "https://dle.rae.es/poco",
+      "https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions",
       "https://www.rae.es/dpd/h",
-      "https://dle.rae.es/estudiar",
       "https://www.rae.es/dpd/interrogaci%C3%B3n"
     ],
     "relatedFiles": [
-      "read-spanish.md",
-      "introduce-yourself.md",
+      "ask-for-clarification.md",
+      "at-a-cafe.md",
       "build-simple-sentences.md",
-      "ser-estar.md",
-      "spanish-articles.md",
-      "ask-for-clarification.md"
+      "make-plans-in-spanish.md",
+      "read-spanish.md",
+      "short-practice-routine.md"
     ],
     "commercialCta": null,
-    "sha256": "3e73db72637f87d50cb0f57f999794a129262817246eb8aa7e9672af1e4169ed",
+    "sha256": "95598be77e4a287ed1ce366efd0d134569ba51141c6ead441711b7f5e93e508c",
     "editorialApproval": {
       "by": "Fran",
       "source": "Aprobación expresa en este chat: Excelente. Aprobados; hay que salir live con esto.",
       "date": "2026-11-03",
       "scope": "Aprobado para publicación por responsable web. Natali leerá después de salir live; no revisión humana de Natali atribuida."
     },
-    "publicUrl": "https://www.espanolconnatali.com/resources/spanish-from-zero/"
+    "publicUrl": "https://www.espanolconnatali.com/resources/spanish-from-zero/",
+    "seoTitle": "Испанский с нуля: маршрут от первой фразы до маленького разговора",
+    "titleEs": "Español desde cero: de la primera frase a una conversación breve",
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/at-a-cafe/",
+      "/resources/build-simple-sentences/",
+      "/resources/make-plans-in-spanish/",
+      "/resources/read-spanish/",
+      "/resources/short-practice-routine/"
+    ],
+    "readingTimeMinutes": 13,
+    "downloadRoute": "/assets/downloads/spanish-from-zero-workbook-ru.pdf"
   },
   {
     "id": "ECN-FR-008",

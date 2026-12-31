@@ -71,17 +71,15 @@
     {
       "id": "ECN-FR-006",
       "articleRoute": "/resources/spanish-from-zero/",
-      "sourceFile": "editorial/articles/spanish-from-zero.md",
-      "sourceSha256": "3e73db72637f87d50cb0f57f999794a129262817246eb8aa7e9672af1e4169ed",
-      "file": "output/pdf/spanish-from-zero-workbook-ru.pdf",
+      "sourceFile": "editorial/drafts/from-zero-v2/spanish-from-zero.md",
+      "sourceSha256": "95598be77e4a287ed1ce366efd0d134569ba51141c6ead441711b7f5e93e508c",
+      "file": "output/revision-pendientes-2026-12-29/spanish-from-zero-revision.pdf",
       "downloadRoute": "/assets/downloads/spanish-from-zero-workbook-ru.pdf",
-      "sha256": "6f5734a1147d15543483efa7aaa268363708cd673c11c82db43fd495fbea82bc",
-      "pages": 4,
-      "status": "ready_for_web_integration_not_published",
-      "contentCheck": "Full PDF text preserved except removed AI disclosure; page count unchanged; 2026-11-07",
-      "visualCheck": "Updated editorial note rendered and visually checked in contact sheets; 2026-11-07",
-      "bytes": 99177,
-      "version": "1.0-editorial-note"
+      "sha256": "2b7cf611cb363f5b77fffa5afee557d9b2c9b9ced553353e82c26a8d27da632e",
+      "pages": 8,
+      "status": "ready_for_web_integration",
+      "bytes": 76894,
+      "version": "2.1"
     },
     {
       "id": "ECN-FR-008",
