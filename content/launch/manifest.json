@@ -601,14 +601,14 @@
   },
   {
     "id": "ECN-FR-025",
-    "version": "1.0",
+    "version": "2.1",
     "status": "approved_for_publication",
     "language": "ru",
-    "sourceFile": "editorial/articles/te-quiero-te-amo-me-gustas.md",
+    "sourceFile": "editorial/batches/2027-01-01/complement/revision/te-quiero-te-amo-me-gustas.md",
     "route": "/resources/te-quiero-te-amo-me-gustas/",
     "routeStatus": "proposed_not_live",
-    "title": "Te quiero, te amo и me gustas: как говорить о чувствах на испанском",
-    "description": "Любовь и симпатия без универсальной шкалы: примеры и ответы.",
+    "title": "Te quiero, te amo, me gustas: как сказать о чувствах и ответить своими словами",
+    "description": "Пять учебных разговоров о чувствах: дружба, семья, симпатия, личный смысл признания и честный ответ. Двенадцать заданий с объяснениями.",
     "author": {
       "type": "Organization",
       "name": "Редакция Español con Natali"
@@ -616,20 +616,24 @@
     "humanReviewer": null,
     "preparedAt": "2026-11-04",
     "publishedAt": "2026-11-05",
-    "updatedAt": null,
+    "updatedAt": "2027-01-01",
     "canonicalOrigin": "https://www.espanolconnatali.com",
-    "wordCount": 689,
+    "wordCount": 2316,
     "sourceUrls": [
       "https://dle.rae.es/querer",
       "https://dle.rae.es/amar",
-      "https://www.rae.es/dpd/gustar"
+      "https://www.rae.es/dpd/gustar",
+      "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_a1-a2.htm",
+      "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/05_funciones_inventario_b1-b2.htm",
+      "https://www.collinsdictionary.com/dictionary/spanish-english/estar-para"
     ],
     "relatedFiles": [
       "gustar.md",
-      "compliments-in-spanish.md"
+      "compliments-in-spanish.md",
+      "ask-for-clarification.md"
     ],
     "commercialCta": null,
-    "sha256": "b2ff12fae593dc49d16b8cb690b0d3dc19297558b2080b22b20fcac7b7f0b267",
+    "sha256": "bda4f77f573fbdc1d397d68a7ec5642609aa13b60bef766854d47635799655b4",
     "editorialApproval": {
       "by": "Fran",
       "date": "2026-11-05",
@@ -639,8 +643,12 @@
     "titleEs": "Te quiero, te amo y me gustas",
     "relatedRoutes": [
       "/resources/gustar/",
-      "/resources/compliments-in-spanish/"
-    ]
+      "/resources/compliments-in-spanish/",
+      "/resources/ask-for-clarification/"
+    ],
+    "seoTitle": "Te quiero, te amo, me gustas: как сказать о чувствах и ответить своими словами",
+    "readingTimeMinutes": 12,
+    "downloadRoute": "/assets/downloads/te-quiero-te-amo-me-gustas-workbook-ru.pdf"
   },
   {
     "id": "ECN-FR-012",
@@ -3073,9 +3081,9 @@
   },
   {
     "id": "ECN-FR-069",
-    "version": "1.0",
+    "version": "1.0.1",
     "language": "ru",
-    "sourceFile": "editorial/batches/2027-01-01/talk-about-changing-habits.md",
+    "sourceFile": "editorial/batches/2027-01-01/corrections/talk-about-changing-habits-v1.0.1.md",
     "route": "/resources/talk-about-changing-habits/",
     "title": "Как говорить об изменении привычек по-испански",
     "titleEs": "Cómo hablar de cambios de hábitos en español",
@@ -3091,7 +3099,7 @@
     "wordCount": 1431,
     "readingTimeMinutes": 10,
     "estimatedPracticeMinutes": 25,
-    "sha256": "60819cee3e02dcc6bf72f849cf3a3fe4ddccd4d7e3f9b0074e7622c8623e3c21",
+    "sha256": "e3c40b2a9ed78a3a860a1392b9e0cb5b4e3d6140119df5c1304c87be58924574",
     "commercialCta": null,
     "relatedRoutes": [
       "/resources/make-plans-in-spanish/",
@@ -3113,7 +3121,7 @@
     "status": "approved_for_publication",
     "pillar": "P2",
     "publishedAt": "2027-01-01",
-    "updatedAt": null,
+    "updatedAt": "2027-01-01",
     "editorialApproval": {
       "by": "Fran",
       "date": "2026-11-10",

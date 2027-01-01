@@ -183,18 +183,15 @@
     {
       "id": "ECN-FR-025",
       "articleRoute": "/resources/te-quiero-te-amo-me-gustas/",
-      "sourceFile": "editorial/articles/te-quiero-te-amo-me-gustas.md",
-      "sourceSha256": "b2ff12fae593dc49d16b8cb690b0d3dc19297558b2080b22b20fcac7b7f0b267",
-      "file": "output/pdf/2026-11-04/te-quiero-te-amo-me-gustas-workbook-ru.pdf",
+      "sourceFile": "editorial/batches/2027-01-01/complement/revision/te-quiero-te-amo-me-gustas.md",
+      "sourceSha256": "bda4f77f573fbdc1d397d68a7ec5642609aa13b60bef766854d47635799655b4",
       "downloadRoute": "/assets/downloads/te-quiero-te-amo-me-gustas-workbook-ru.pdf",
-      "sha256": "c3bf5c9c08dce1236a8d1a387c48bfe56c41d05d1c72d485f9f7cdc7432f0859",
-      "pages": 4,
-      "status": "approved_for_web_release",
-      "contentCheck": "Full PDF text preserved except removed AI disclosure; page count unchanged; 2026-11-07",
-      "visualCheck": "Updated editorial note rendered and visually checked in contact sheets; 2026-11-07",
-      "visualEvidence": "editorial/batches/2026-11-04/qa/pdf/ECN-FR-025.jpg",
-      "version": "1.2-editorial-note",
-      "bytes": 97434
+      "file": "output/pdf/2027-01-01/te-quiero-te-amo-me-gustas-workbook-ru-v2.1.pdf",
+      "sha256": "6c4182ad5a15cff675ee37a568301a73a8acb9b31d153b759a744254b077ccbb",
+      "pages": 8,
+      "bytes": 38346,
+      "status": "ready_for_web_integration",
+      "version": "2.1"
     },
     {
       "id": "ECN-FR-012",
@@ -894,14 +891,15 @@
     {
       "id": "ECN-FR-069",
       "articleRoute": "/resources/talk-about-changing-habits/",
+      "sourceFile": "editorial/batches/2027-01-01/corrections/talk-about-changing-habits-v1.0.1.md",
+      "sourceSha256": "e3c40b2a9ed78a3a860a1392b9e0cb5b4e3d6140119df5c1304c87be58924574",
       "downloadRoute": "/assets/downloads/talk-about-changing-habits-workbook-ru.pdf",
-      "file": "output/pdf/2027-01-01/talk-about-changing-habits-workbook-ru.pdf",
-      "sourceSha256": "60819cee3e02dcc6bf72f849cf3a3fe4ddccd4d7e3f9b0074e7622c8623e3c21",
-      "sourceFile": "editorial/batches/2027-01-01/talk-about-changing-habits.md",
-      "sha256": "94d3a233f66e609fc40f9f67fcd6677b90e17fb73517960ebfddd64341a3737f",
+      "file": "output/pdf/2027-01-01/talk-about-changing-habits-workbook-ru-v1.0.1.pdf",
+      "sha256": "0700d0bbe42759bd01974a2ff37f0e9613b575049c0d4fb9f3f997ff0840e8ab",
       "pages": 9,
-      "bytes": 51099,
-      "status": "ready_for_web_integration"
+      "bytes": 51109,
+      "status": "ready_for_web_integration",
+      "version": "1.0.1"
     }
   ]
 }
