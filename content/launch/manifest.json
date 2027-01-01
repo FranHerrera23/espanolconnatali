@@ -3070,5 +3070,54 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-069",
+    "version": "1.0",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2027-01-01/talk-about-changing-habits.md",
+    "route": "/resources/talk-about-changing-habits/",
+    "title": "Как говорить об изменении привычек по-испански",
+    "titleEs": "Cómo hablar de cambios de hábitos en español",
+    "seoTitle": "Как говорить об изменении привычек по-испански",
+    "description": "Как рассказать, что вы начали, продолжаете, снова делаете или перестали делать. Пять диалогов и 12 упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2027-01-01",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1431,
+    "readingTimeMinutes": 10,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "60819cee3e02dcc6bf72f849cf3a3fe4ddccd4d7e3f9b0074e7622c8623e3c21",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/make-plans-in-spanish/",
+      "/resources/tell-what-you-did-yesterday/"
+    ],
+    "relatedFiles": [
+      "make-plans-in-spanish.md",
+      "tell-what-you-did-yesterday.md"
+    ],
+    "downloadRoute": "/assets/downloads/talk-about-changing-habits-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://temporalweb.asale.org/gtg/per%C3%ADfrasis-verbal-tempoaspectual",
+      "https://dle.rae.es/retomar"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P2",
+    "publishedAt": "2027-01-01",
+    "updatedAt": null,
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]

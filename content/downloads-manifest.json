@@ -890,6 +890,18 @@
       "pages": 9,
       "bytes": 50826,
       "status": "ready_for_web_integration"
+    },
+    {
+      "id": "ECN-FR-069",
+      "articleRoute": "/resources/talk-about-changing-habits/",
+      "downloadRoute": "/assets/downloads/talk-about-changing-habits-workbook-ru.pdf",
+      "file": "output/pdf/2027-01-01/talk-about-changing-habits-workbook-ru.pdf",
+      "sourceSha256": "60819cee3e02dcc6bf72f849cf3a3fe4ddccd4d7e3f9b0074e7622c8623e3c21",
+      "sourceFile": "editorial/batches/2027-01-01/talk-about-changing-habits.md",
+      "sha256": "94d3a233f66e609fc40f9f67fcd6677b90e17fb73517960ebfddd64341a3737f",
+      "pages": 9,
+      "bytes": 51099,
+      "status": "ready_for_web_integration"
     }
   ]
 }
