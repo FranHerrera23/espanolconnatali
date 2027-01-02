@@ -900,6 +900,18 @@
       "bytes": 51109,
       "status": "ready_for_web_integration",
       "version": "1.0.1"
+    },
+    {
+      "id": "ECN-FR-070",
+      "articleRoute": "/resources/ask-for-a-key-copy/",
+      "downloadRoute": "/assets/downloads/ask-for-a-key-copy-workbook-ru.pdf",
+      "file": "output/pdf/2027-01-02/ask-for-a-key-copy-workbook-ru.pdf",
+      "sourceSha256": "677ab9976ad7680df2aaa27038a805a241a074f66efaa683f3ed2c5733af9f7f",
+      "sourceFile": "editorial/batches/2027-01-02/ask-for-a-key-copy.md",
+      "sha256": "f9d3a79197b224ae275a9e6194001f969bcd19df3fbf358bc3180b54b5345309",
+      "pages": 9,
+      "bytes": 50866,
+      "status": "ready_for_web_integration"
     }
   ]
 }

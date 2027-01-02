@@ -3127,5 +3127,54 @@
       "date": "2026-11-10",
       "source": "Autorización general de publicación autónoma diaria."
     }
+  },
+  {
+    "id": "ECN-FR-070",
+    "version": "1.0",
+    "language": "ru",
+    "sourceFile": "editorial/batches/2027-01-02/ask-for-a-key-copy.md",
+    "route": "/resources/ask-for-a-key-copy/",
+    "title": "Как попросить сделать дубликат ключа по-испански",
+    "titleEs": "Cómo pedir una copia de una llave en español",
+    "seoTitle": "Как попросить сделать дубликат ключа по-испански",
+    "description": "Как заказать дубликат ключа, уточнить цену и срок, а также объяснить, что копия не работает. Пять диалогов и 12 упражнений с ответами.",
+    "author": {
+      "type": "Organization",
+      "name": "Редакция Español con Natali"
+    },
+    "humanReviewer": null,
+    "preparedAt": "2027-01-02",
+    "canonicalOrigin": "https://www.espanolconnatali.com",
+    "wordCount": 1387,
+    "readingTimeMinutes": 10,
+    "estimatedPracticeMinutes": 25,
+    "sha256": "677ab9976ad7680df2aaa27038a805a241a074f66efaa683f3ed2c5733af9f7f",
+    "commercialCta": null,
+    "relatedRoutes": [
+      "/resources/ask-for-clarification/",
+      "/resources/describe-a-lost-item/"
+    ],
+    "relatedFiles": [
+      "ask-for-clarification.md",
+      "describe-a-lost-item.md"
+    ],
+    "downloadRoute": "/assets/downloads/ask-for-a-key-copy-workbook-ru.pdf",
+    "sourceUrls": [
+      "https://dle.rae.es/duplicado",
+      "https://www.leroymerlin.es/servicios/servicio-de-duplicado-de-llaves.html"
+    ],
+    "schemaTypes": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "status": "approved_for_publication",
+    "pillar": "P2",
+    "publishedAt": "2027-01-02",
+    "updatedAt": null,
+    "editorialApproval": {
+      "by": "Fran",
+      "date": "2026-11-10",
+      "source": "Autorización general de publicación autónoma diaria."
+    }
   }
 ]
